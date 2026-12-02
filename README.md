@@ -1,4 +1,4 @@
-## HOLA, esto es prueva, la sincro con git esta en la otra cuenta 👋
+## HOLA, esto es prueba, la sincro con Git esta en la otra cuenta 👋
 
 <!--
 **jjnahuel/jjnahuel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
